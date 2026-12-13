@@ -22,9 +22,9 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MADS — BANIJYIQ & VIPER BYTE",
+  title: "M.A.D.S. India — BANIJYIQ & VIPER BYTE",
   description:
-    "MADS is the mother brand behind BANIJYIQ (billing & stock inventory management) and VIPER BYTE (snake game & real-time chat).",
+    "M.A.D.S. India is the parent studio behind BANIJYIQ (billing & stock inventory software) and VIPER BYTE (retro snake game & secret Signal-encrypted chat).",
 };
 
 export default function RootLayout({

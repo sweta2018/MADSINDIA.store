@@ -1,43 +1,54 @@
-import { MadsLogo } from "@/components/MadsLogo";
+const VIPER_BYTE_PLAY_STORE_URL =
+  "https://play.google.com/store/search?q=Viper%20Byte%20MADS&c=apps";
 
-const apps = [
+const viperScreens = [
   {
-    id: "banijyiq",
-    num: "01",
-    name: "BANIJYIQ",
-    tag: "Billing & Stock Inventory",
-    description:
-      "Billing software and stock inventory management built for clarity and speed. Generate GST-ready invoices, track live SKU levels, and stay ahead of restocks.",
-    image: "/images/banijyiq-demo.jpg",
-    imageAlt: "BANIJYIQ billing software and stock inventory demo preview",
-    previewLabel: "banijyiq · demo preview",
-    accent: "lime" as const,
-    status: "Web & Desktop · Demo Screenshot",
-    features: [
-      { title: "Instant GST Billing", detail: "Clean invoices in seconds" },
-      { title: "Live Stock Ledger", detail: "Real-time SKU & batch sync" },
-      { title: "Low-Stock Alerts", detail: "Smart reorder thresholds" },
-      { title: "Revenue Insights", detail: "Daily & monthly sales pulse" },
-    ],
+    src: "/images/screen2.jpeg",
+    tag: "Retro Console",
+    title: "Snake, Remixed",
+    desc: "Classic handheld D-pad controls on modern screens.",
   },
   {
-    id: "viper-byte",
-    num: "02",
-    name: "VIPER BYTE",
-    tag: "Snake Game & Live Chat",
-    description:
-      "Retro-modern neon snake arcade gameplay fused with real-time chat. Chase high scores, talk in live rooms, and challenge friends in one fast app.",
-    image: "/images/viper-byte-demo.jpg",
-    imageAlt: "VIPER BYTE neon snake game and real-time chat demo preview",
-    previewLabel: "viper byte · demo preview",
-    accent: "cyan" as const,
-    status: "Arcade + Social · Demo Screenshot",
-    features: [
-      { title: "Neon Snake Engine", detail: "Crisp, responsive arcade play" },
-      { title: "Arena Live Chat", detail: "Real-time room messaging" },
-      { title: "Score Battles", detail: "Beat records & flex runs" },
-      { title: "Dark-First Speed", detail: "Zero clutter, instant launch" },
-    ],
+    src: "/images/screen3.jpeg",
+    tag: "High Scores",
+    title: "Eat. Grow. Win!",
+    desc: "Unlock medals and chase your longest run.",
+  },
+  {
+    src: "/images/screen4.jpeg",
+    tag: "8 Modes",
+    title: "8 Ways to Play",
+    desc: "Classic, Stage, Time, Maze, Portal, Poison, Darkness & Bomb Miner.",
+  },
+  {
+    src: "/images/screen5.jpeg",
+    tag: "Themes",
+    title: "Seasonal Packs",
+    desc: "Festive visual skins for special occasions.",
+  },
+  {
+    src: "/images/screen6.jpeg",
+    tag: "Stealth Unlock",
+    title: "Your Secret Key",
+    desc: "A custom 4-arrow D-pad combo opens your private chat.",
+  },
+  {
+    src: "/images/screen7.jpeg",
+    tag: "Instants",
+    title: "Snap & Share",
+    desc: "Quick photo instants and reactions for buddies.",
+  },
+  {
+    src: "/images/screen8.jpeg",
+    tag: "Encrypted",
+    title: "Chat in Secret",
+    desc: "End-to-end encrypted messaging with the Signal Protocol.",
+  },
+  {
+    src: "/images/screen9.jpeg",
+    tag: "Vault Lock",
+    title: "Locked Tight",
+    desc: "Fingerprint, PIN, idle lock, and Panic Shake protection.",
   },
 ];
 
@@ -46,42 +57,67 @@ const pillars = [
     num: "01",
     title: "Mother Brand Focus",
     detail:
-      "MADS unites business utility and arcade play under one engineering standard.",
+      "M.A.D.S. India unites commercial billing precision and privacy-first arcade social apps under one roof.",
     tint: "",
   },
   {
     num: "02",
     title: "Built Without Bloat",
     detail:
-      "Every screen is tuned for fast daily use — clear billing for teams, instant play for gamers.",
+      "Clear GST & stock workflows in BANIJYIQ, and instant retro play + secret messaging in VIPER BYTE.",
     tint: "tint-cyan",
   },
   {
     num: "03",
     title: "Crafted in India",
     detail:
-      "Designed from India with real-world GST workflows and responsive real-time experiences.",
+      "Designed and engineered in India with reliable performance and thoughtful visual craft.",
     tint: "tint-warm",
   },
 ];
+
+function GooglePlayIcon() {
+  return (
+    <svg
+      width="18"
+      height="18"
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path d="M3.61 1.814L13.793 12 3.61 22.186a1.77 1.77 0 0 1-.41-1.138V2.952c0-.43.153-.833.41-1.138zm11.24 11.243l2.63 2.63-9.73 5.568 7.1-8.198zm3.74-3.74l3.18 1.82c.97.555.97 1.945 0 2.5l-3.18 1.82-2.96-2.96 2.96-3.18zm-10.84-6.97l9.73 5.568-2.63 2.63-7.1-8.198z" />
+    </svg>
+  );
+}
 
 export default function HomePage() {
   return (
     <>
       <header className="site-header">
         <div className="header-bar">
-          <a href="#top" aria-label="MADS Home">
-            <MadsLogo size={32} />
+          <a href="#top" className="mads-logo-pill" aria-label="MADS India Home">
+            <img
+              src="/images/mads-logo.png"
+              alt="M.A.D.S. India Logo"
+              width={130}
+              height={36}
+            />
           </a>
 
           <nav className="nav-links" aria-label="Primary navigation">
             <a href="#products">Products</a>
+            <a href="#screens">Screens</a>
             <a href="#about">About</a>
             <a href="#contact">Contact</a>
           </nav>
 
-          <a href="#products" className="nav-cta">
-            Explore Apps
+          <a
+            href={VIPER_BYTE_PLAY_STORE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="nav-cta"
+          >
+            Get Viper Byte
           </a>
         </div>
       </header>
@@ -92,7 +128,7 @@ export default function HomePage() {
           <div className="container">
             <div className="hero-pill">
               <span className="pill-dot" />
-              <span>MADS · INDIA — ONE HOUSE, TWO APPS</span>
+              <span>M.A.D.S. INDIA — ONE HOUSE, TWO APPS</span>
             </div>
 
             <h1>
@@ -102,45 +138,88 @@ export default function HomePage() {
             </h1>
 
             <p className="hero-desc">
-              MADS is the parent brand powering everyday commerce through{" "}
-              <strong>BANIJYIQ</strong> and real-time arcade play through{" "}
-              <strong>VIPER BYTE</strong>.
+              M.A.D.S. India is the mother brand powering smart commerce through{" "}
+              <strong>BANIJYIQ</strong> and retro snake + encrypted secret
+              chat through <strong>VIPER BYTE</strong>.
             </p>
 
             <div className="hero-actions">
-              <a href="#banijyiq" className="btn btn-juicy">
-                Explore BANIJYIQ
+              <a
+                href={VIPER_BYTE_PLAY_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-juicy"
+              >
+                <GooglePlayIcon />
+                <span>Get VIPER BYTE on Google Play</span>
               </a>
-              <a href="#viper-byte" className="btn btn-glass">
-                Meet VIPER BYTE
+              <a href="#banijyiq" className="btn btn-glass">
+                Explore BANIJYIQ
               </a>
             </div>
 
             <div className="bento-strip">
               <div className="glass-box bento-card tint-warm">
-                <span className="bento-kicker">MOTHER BRAND</span>
-                <h2>MADS Studio</h2>
-                <p>
-                  One independent product house building sharp utility and social
-                  apps.
-                </p>
+                <div className="bento-top">
+                  <span className="bento-kicker">MOTHER BRAND</span>
+                  <div className="mads-logo-pill">
+                    <img
+                      src="/images/mads-logo.png"
+                      alt="M.A.D.S. India"
+                      width={92}
+                      height={26}
+                    />
+                  </div>
+                </div>
+                <div>
+                  <h2>M.A.D.S. Studio</h2>
+                  <p>
+                    Independent software house building sharp business tools and
+                    playful privacy-first social apps.
+                  </p>
+                </div>
               </div>
 
               <a href="#banijyiq" className="glass-box bento-card">
-                <span className="bento-kicker">01 · COMMERCE</span>
-                <h2>BANIJYIQ</h2>
-                <p>
-                  Billing software and stock inventory management made
-                  effortless.
-                </p>
+                <div className="bento-top">
+                  <span className="bento-kicker">01 · COMMERCE</span>
+                  <div className="app-squircle">
+                    <img
+                      src="/images/banijiq-logo.jpeg"
+                      alt="BANIJYIQ Logo"
+                      width={44}
+                      height={44}
+                    />
+                  </div>
+                </div>
+                <div>
+                  <h2>BANIJYIQ</h2>
+                  <p>
+                    Billing software and live stock inventory management built
+                    for speed.
+                  </p>
+                </div>
               </a>
 
               <a href="#viper-byte" className="glass-box bento-card tint-cyan">
-                <span className="bento-kicker">02 · ARCADE &amp; CHAT</span>
-                <h2>VIPER BYTE</h2>
-                <p>
-                  Classic neon snake action combined with real-time group chat.
-                </p>
+                <div className="bento-top">
+                  <span className="bento-kicker">02 · ARCADE &amp; SECRET CHAT</span>
+                  <div className="app-squircle">
+                    <img
+                      src="/images/viper-byte-icon.jpeg"
+                      alt="VIPER BYTE Icon"
+                      width={44}
+                      height={44}
+                    />
+                  </div>
+                </div>
+                <div>
+                  <h2>VIPER BYTE</h2>
+                  <p>
+                    Play retro Snake across 8 modes, unlock secret Signal chat
+                    with a D-pad combo.
+                  </p>
+                </div>
               </a>
             </div>
           </div>
@@ -153,79 +232,291 @@ export default function HomePage() {
                 Two distinct apps, <em>one</em> studio
               </h2>
               <p>
-                Explore the products running under MADS — replace the demo
-                previews anytime with your live app screenshots.
+                Built under M.A.D.S. India — from GST billing &amp; stock
+                control to arcade snake &amp; end-to-end encrypted chat.
               </p>
             </div>
 
             <div className="apps-stack">
-              {apps.map((app) => {
-                const isAlt = app.accent === "cyan";
-
-                const copyBlock = (
-                  <div className="app-copy">
-                    <span className={`app-badge ${isAlt ? "cyan" : ""}`}>
-                      {app.num} · {app.tag}
-                    </span>
-                    <h3>{app.name}</h3>
-                    <p>{app.description}</p>
-
-                    <div className="gradient-mini-grid">
-                      {app.features.map((feat) => (
-                        <div key={feat.title} className="gradient-mini-box">
-                          <strong>{feat.title}</strong>
-                          <span>{feat.detail}</span>
-                        </div>
-                      ))}
-                    </div>
-
-                    <span className="app-status">{app.status}</span>
-                  </div>
-                );
-
-                const previewBlock = (
-                  <div className="preview-frame">
-                    <div className="frame-bar">
-                      <div className="frame-dots">
-                        <i />
-                        <i />
-                        <i />
-                      </div>
-                      <span>{app.previewLabel}</span>
-                    </div>
-                    <div className="frame-img-wrap">
+              {/* 01 BANIJYIQ */}
+              <article id="banijyiq" className="glass-box app-panel">
+                <div className="app-copy">
+                  <div className="app-identity">
+                    <div className="app-squircle">
                       <img
-                        src={app.image}
-                        alt={app.imageAlt}
-                        width={1200}
-                        height={750}
+                        src="/images/banijiq-logo.jpeg"
+                        alt="BANIJYIQ Logo"
+                        width={54}
+                        height={54}
                       />
                     </div>
+                    <div>
+                      <span className="app-badge">01 · Billing &amp; Stock</span>
+                      <h3>BANIJYIQ</h3>
+                    </div>
                   </div>
-                );
 
-                return (
-                  <article
-                    key={app.id}
-                    id={app.id}
-                    className={`glass-box app-panel ${
-                      isAlt ? "alt tint-cyan" : ""
-                    }`}
-                  >
-                    {isAlt ? (
-                      <>
-                        {previewBlock}
-                        {copyBlock}
-                      </>
-                    ) : (
-                      <>
-                        {copyBlock}
-                        {previewBlock}
-                      </>
-                    )}
-                  </article>
-                );
-              })}
+                  <p>
+                    Billing software and stock inventory management crafted for
+                    shops and growing businesses. Generate GST-ready invoices,
+                    sync SKU quantities in real time, and prevent stockouts.
+                  </p>
+
+                  <div className="gradient-mini-grid">
+                    <div className="gradient-mini-box">
+                      <strong>Instant GST Billing</strong>
+                      <span>Clean invoices in seconds</span>
+                    </div>
+                    <div className="gradient-mini-box">
+                      <strong>Live Stock Ledger</strong>
+                      <span>Real-time SKU &amp; batch sync</span>
+                    </div>
+                    <div className="gradient-mini-box">
+                      <strong>Low-Stock Alerts</strong>
+                      <span>Reorder warnings before runout</span>
+                    </div>
+                    <div className="gradient-mini-box">
+                      <strong>Revenue Analytics</strong>
+                      <span>Daily &amp; monthly sales pulse</span>
+                    </div>
+                  </div>
+
+                  <div className="app-actions-row">
+                    <a href="#contact" className="btn btn-glass">
+                      Request BANIJYIQ Demo
+                    </a>
+                    <span className="app-status">
+                      Business Suite · Preview UI
+                    </span>
+                  </div>
+                </div>
+
+                <div className="preview-frame">
+                  <div className="frame-bar">
+                    <div className="frame-dots">
+                      <i />
+                      <i />
+                      <i />
+                    </div>
+                    <span>banijyiq · billing &amp; stock dashboard</span>
+                  </div>
+                  <div className="frame-img-wrap">
+                    <img
+                      src="/images/banijyiq-demo.jpg"
+                      alt="BANIJYIQ billing software and stock inventory preview"
+                      width={1200}
+                      height={750}
+                    />
+                  </div>
+                </div>
+              </article>
+
+              {/* 02 VIPER BYTE */}
+              <article id="viper-byte" className="glass-box app-panel alt tint-cyan">
+                <div className="preview-frame">
+                  <div className="frame-bar">
+                    <div className="frame-dots">
+                      <i />
+                      <i />
+                      <i />
+                    </div>
+                    <span>viper byte · play snake. chat in secret.</span>
+                  </div>
+                  <div className="frame-img-wrap">
+                    <img
+                      src="/images/screen1.jpeg"
+                      alt="VIPER BYTE Play Snake Chat in Secret Banner"
+                      width={1200}
+                      height={750}
+                    />
+                  </div>
+                </div>
+
+                <div className="app-copy">
+                  <div className="app-identity">
+                    <div className="app-squircle">
+                      <img
+                        src="/images/viper-byte-icon.jpeg"
+                        alt="VIPER BYTE App Icon"
+                        width={54}
+                        height={54}
+                      />
+                    </div>
+                    <img
+                      src="/images/viberbytetxt.png"
+                      alt="VIPER BYTE"
+                      className="viper-wordmark"
+                      width={180}
+                      height={52}
+                    />
+                  </div>
+
+                  <span className="app-badge cyan">
+                    02 · Snake Arcade &amp; Secret Chat
+                  </span>
+
+                  <p>
+                    A real retro Snake game inside a handheld console — with a
+                    hidden Signal-Protocol chat vault unlocked only by your
+                    secret 4-arrow D-pad combo.
+                  </p>
+
+                  <div className="gradient-mini-grid">
+                    <div className="gradient-mini-box">
+                      <strong>8 Ways to Play</strong>
+                      <span>Maze, Portal, Poison, Darkness &amp; more</span>
+                    </div>
+                    <div className="gradient-mini-box">
+                      <strong>Secret D-Pad Combo</strong>
+                      <span>Hidden vault behind the game</span>
+                    </div>
+                    <div className="gradient-mini-box">
+                      <strong>Signal Protocol E2EE</strong>
+                      <span>Private chats, no phone needed</span>
+                    </div>
+                    <div className="gradient-mini-box">
+                      <strong>Panic Shake &amp; PIN</strong>
+                      <span>Fingerprint lock + instant hide</span>
+                    </div>
+                  </div>
+
+                  <div className="app-actions-row">
+                    <a
+                      href={VIPER_BYTE_PLAY_STORE_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn btn-juicy"
+                    >
+                      <GooglePlayIcon />
+                      <span>Download on Google Play</span>
+                    </a>
+                    <span className="app-status">Android · Live Release</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        {/* VIPER BYTE Screens Showcase */}
+        <section id="screens" className="section-block">
+          <div className="container">
+            <div className="section-header">
+              <h2>
+                Inside <em>VIPER BYTE</em>
+              </h2>
+              <p>
+                Every mode, seasonal pack, secret D-pad key, and encrypted chat
+                screen designed for speed and privacy.
+              </p>
+            </div>
+
+            <div className="screens-grid">
+              {viperScreens.map((screen, idx) => (
+                <div
+                  key={screen.src}
+                  className={`glass-box screen-card ${
+                    idx % 3 === 1
+                      ? "tint-cyan"
+                      : idx % 3 === 2
+                        ? "tint-warm"
+                        : ""
+                  }`}
+                >
+                  <div className="screen-media">
+                    <img
+                      src={screen.src}
+                      alt={`${screen.title} — ${screen.desc}`}
+                      width={450}
+                      height={800}
+                    />
+                  </div>
+                  <div className="screen-meta">
+                    <span>{screen.tag}</span>
+                    <h3>{screen.title}</h3>
+                    <p>{screen.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Juicy-Style VIPER BYTE Play Store Showcase Banner */}
+        <section className="section-block">
+          <div className="container">
+            <div className="juicy-banner">
+              <div className="juicy-left">
+                <div className="juicy-app-icon">
+                  <img
+                    src="/images/viper-byte-icon.jpeg"
+                    alt="VIPER BYTE Icon"
+                    width={62}
+                    height={62}
+                  />
+                </div>
+
+                <h2>Play Snake. Chat in secret.</h2>
+                <p>
+                  8 retro arcade modes, instant snaps, and Signal-encrypted
+                  private chats unlocked by your secret D-pad combo.
+                </p>
+
+                <a
+                  href={VIPER_BYTE_PLAY_STORE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="play-cta-btn"
+                >
+                  <GooglePlayIcon />
+                  <span>Get VIPER BYTE on Google Play</span>
+                </a>
+
+                <div className="juicy-badges">
+                  <span className="juicy-badge-pill">
+                    🔒 Signal Protocol E2EE
+                  </span>
+                  <span>• No phone number needed</span>
+                </div>
+              </div>
+
+              <div className="juicy-right" aria-hidden="true">
+                <div className="floating-chips">
+                  <div className="float-chip red">
+                    <span>🔒</span>
+                    <div>
+                      <strong>Panic Shake Armed</strong>
+                      <span>Instant vault hide on shake</span>
+                    </div>
+                  </div>
+                  <div className="float-chip green">
+                    <span>🐍</span>
+                    <div>
+                      <strong>Secret D-Pad Combo</strong>
+                      <span>Signal E2EE chat unlocked</span>
+                    </div>
+                  </div>
+                  <div className="float-chip amber">
+                    <span>🏆</span>
+                    <div>
+                      <strong>8 Arcade Modes Ready</strong>
+                      <span>Classic, Maze, Portal &amp; Bomb Miner</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="collage-phones">
+                  <div className="collage-shot">
+                    <img src="/images/screen4.jpeg" alt="" />
+                  </div>
+                  <div className="collage-shot">
+                    <img src="/images/screen8.jpeg" alt="" />
+                  </div>
+                  <div className="collage-shot">
+                    <img src="/images/screen6.jpeg" alt="" />
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -234,7 +525,7 @@ export default function HomePage() {
           <div className="container">
             <div className="section-header">
               <h2>
-                Why <em>MADS</em> builds differently
+                Why <em>M.A.D.S.</em> builds differently
               </h2>
               <p>
                 Simple, clean, gradient-framed software designed to feel good on
@@ -261,9 +552,10 @@ export default function HomePage() {
           <div className="container">
             <div className="glass-box cta-box">
               <div>
-                <h2>Want early access or a live demo?</h2>
+                <h2>Want early access or a BANIJYIQ walkthrough?</h2>
                 <p>
-                  Get in touch with the MADS team for BANIJYIQ or VIPER BYTE.
+                  Get in touch with the M.A.D.S. India team for BANIJYIQ or
+                  VIPER BYTE inquiries.
                 </p>
               </div>
               <a href="mailto:hello@madsindia.store" className="btn btn-juicy">
@@ -276,8 +568,26 @@ export default function HomePage() {
 
       <footer className="site-footer">
         <div className="container footer-inner">
-          <MadsLogo size={26} />
-          <span>© 2026 MADS. All rights reserved.</span>
+          <a href="#top" className="mads-logo-pill" aria-label="MADS India">
+            <img
+              src="/images/mads-logo.png"
+              alt="M.A.D.S. India"
+              width={110}
+              height={30}
+            />
+          </a>
+          <div className="footer-links">
+            <a href="#banijyiq">BANIJYIQ</a>
+            <a href="#viper-byte">VIPER BYTE</a>
+            <a
+              href={VIPER_BYTE_PLAY_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Play
+            </a>
+          </div>
+          <span>© 2026 M.A.D.S. India. All rights reserved.</span>
         </div>
       </footer>
     </>
