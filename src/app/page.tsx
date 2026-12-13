@@ -5,39 +5,63 @@ const apps = [
     id: "banijyiq",
     num: "01",
     name: "BANIJYIQ",
-    tag: "Business Suite · Billing & Stock",
+    tag: "Billing & Stock Inventory",
     description:
-      "Fast billing software and stock inventory management built for modern retail and wholesale teams. Create clean invoices, track live SKU quantities, and stay ahead of restocks.",
+      "Billing software and stock inventory management built for clarity and speed. Generate GST-ready invoices, track live SKU levels, and stay ahead of restocks.",
     image: "/images/banijyiq-demo.jpg",
     imageAlt: "BANIJYIQ billing software and stock inventory demo preview",
     previewLabel: "banijyiq · demo preview",
-    variant: "light" as const,
-    status: "Web & Desktop · Demo Preview",
+    accent: "lime" as const,
+    status: "Web & Desktop · Demo Screenshot",
     features: [
-      { title: "Instant Billing", detail: "GST-ready invoices in seconds" },
-      { title: "Stock Ledger", detail: "Real-time SKU & batch tracking" },
-      { title: "Low-Stock Alerts", detail: "Restock reminders before runout" },
-      { title: "Sales Insights", detail: "Clear daily & monthly summaries" },
+      { title: "Instant GST Billing", detail: "Clean invoices in seconds" },
+      { title: "Live Stock Ledger", detail: "Real-time SKU & batch sync" },
+      { title: "Low-Stock Alerts", detail: "Smart reorder thresholds" },
+      { title: "Revenue Insights", detail: "Daily & monthly sales pulse" },
     ],
   },
   {
     id: "viper-byte",
     num: "02",
     name: "VIPER BYTE",
-    tag: "Arcade & Social · Snake + Chat",
+    tag: "Snake Game & Live Chat",
     description:
-      "Classic retro-modern snake gameplay paired with real-time chat. Play solo or jump into live rooms to talk, compare high scores, and challenge friends without switching apps.",
+      "Retro-modern neon snake arcade gameplay fused with real-time chat. Chase high scores, talk in live rooms, and challenge friends in one fast app.",
     image: "/images/viper-byte-demo.jpg",
     imageAlt: "VIPER BYTE neon snake game and real-time chat demo preview",
     previewLabel: "viper byte · demo preview",
-    variant: "dark" as const,
-    status: "Arcade + Live Chat · Demo Preview",
+    accent: "cyan" as const,
+    status: "Arcade + Social · Demo Screenshot",
     features: [
-      { title: "Arcade Snake", detail: "Smooth, responsive grid controls" },
-      { title: "Live Chat Rooms", detail: "Real-time messaging alongside play" },
-      { title: "Score Challenges", detail: "Beat room records & share runs" },
-      { title: "Lightweight UI", detail: "Fast dark-mode experience" },
+      { title: "Neon Snake Engine", detail: "Crisp, responsive arcade play" },
+      { title: "Arena Live Chat", detail: "Real-time room messaging" },
+      { title: "Score Battles", detail: "Beat records & flex runs" },
+      { title: "Dark-First Speed", detail: "Zero clutter, instant launch" },
     ],
+  },
+];
+
+const pillars = [
+  {
+    num: "01",
+    title: "Mother Brand Focus",
+    detail:
+      "MADS unites business utility and arcade play under one engineering standard.",
+    tint: "",
+  },
+  {
+    num: "02",
+    title: "Built Without Bloat",
+    detail:
+      "Every screen is tuned for fast daily use — clear billing for teams, instant play for gamers.",
+    tint: "tint-cyan",
+  },
+  {
+    num: "03",
+    title: "Crafted in India",
+    detail:
+      "Designed from India with real-world GST workflows and responsive real-time experiences.",
+    tint: "tint-warm",
   },
 ];
 
@@ -45,9 +69,9 @@ export default function HomePage() {
   return (
     <>
       <header className="site-header">
-        <div className="container header-inner">
+        <div className="header-bar">
           <a href="#top" aria-label="MADS Home">
-            <MadsLogo />
+            <MadsLogo size={32} />
           </a>
 
           <nav className="nav-links" aria-label="Primary navigation">
@@ -56,102 +80,106 @@ export default function HomePage() {
             <a href="#contact">Contact</a>
           </nav>
 
-          <span className="nav-pill">2 Apps Under MADS</span>
+          <a href="#products" className="nav-cta">
+            Explore Apps
+          </a>
         </div>
       </header>
 
       <main id="top">
         <section className="hero">
-          <div className="container hero-grid">
-            <div>
-              <div className="eyebrow">
-                <span className="eyebrow-dot" />
-                <span>MADS · INDIA — SOFTWARE STUDIO</span>
-              </div>
-              <h1>
-                One house.
-                <br />
-                <span>Two distinct</span> worlds.
-              </h1>
-              <p className="hero-desc">
-                MADS is the parent brand behind practical business software and
-                fast social play — powering everyday commerce with{" "}
-                <strong>BANIJYIQ</strong> and real-time arcade fun with{" "}
-                <strong>VIPER BYTE</strong>.
-              </p>
-              <div className="hero-actions">
-                <a href="#banijyiq" className="btn btn-primary">
-                  Explore BANIJYIQ
-                </a>
-                <a href="#viper-byte" className="btn btn-secondary">
-                  Meet VIPER BYTE
-                </a>
-              </div>
+          <div className="hero-glow" aria-hidden="true" />
+          <div className="container">
+            <div className="hero-pill">
+              <span className="pill-dot" />
+              <span>MADS · INDIA — ONE HOUSE, TWO APPS</span>
             </div>
 
-            <div className="house-card" aria-label="MADS brand architecture">
-              <div className="house-apex">
-                <MadsLogo size={30} />
-                <span className="house-badge">MOTHER BRAND</span>
+            <h1>
+              Software built with
+              <br />
+              <em>fresh</em> precision.
+            </h1>
+
+            <p className="hero-desc">
+              MADS is the parent brand powering everyday commerce through{" "}
+              <strong>BANIJYIQ</strong> and real-time arcade play through{" "}
+              <strong>VIPER BYTE</strong>.
+            </p>
+
+            <div className="hero-actions">
+              <a href="#banijyiq" className="btn btn-juicy">
+                Explore BANIJYIQ
+              </a>
+              <a href="#viper-byte" className="btn btn-glass">
+                Meet VIPER BYTE
+              </a>
+            </div>
+
+            <div className="bento-strip">
+              <div className="glass-box bento-card tint-warm">
+                <span className="bento-kicker">MOTHER BRAND</span>
+                <h2>MADS Studio</h2>
+                <p>
+                  One independent product house building sharp utility and social
+                  apps.
+                </p>
               </div>
 
-              <div className="house-branches">
-                <a href="#banijyiq" className="branch-tile biz">
-                  <span className="branch-num">01 / COMMERCE</span>
-                  <h3>BANIJYIQ</h3>
-                  <p>Billing software &amp; stock inventory management.</p>
-                </a>
+              <a href="#banijyiq" className="glass-box bento-card">
+                <span className="bento-kicker">01 · COMMERCE</span>
+                <h2>BANIJYIQ</h2>
+                <p>
+                  Billing software and stock inventory management made
+                  effortless.
+                </p>
+              </a>
 
-                <a href="#viper-byte" className="branch-tile play">
-                  <span className="branch-num">02 / PLAY &amp; CHAT</span>
-                  <h3>VIPER BYTE</h3>
-                  <p>Retro snake game &amp; live chat app.</p>
-                </a>
-              </div>
+              <a href="#viper-byte" className="glass-box bento-card tint-cyan">
+                <span className="bento-kicker">02 · ARCADE &amp; CHAT</span>
+                <h2>VIPER BYTE</h2>
+                <p>
+                  Classic neon snake action combined with real-time group chat.
+                </p>
+              </a>
             </div>
           </div>
         </section>
 
-        <section id="products" className="products-section">
+        <section id="products" className="section-block">
           <div className="container">
-            <div className="section-head">
-              <div>
-                <div className="eyebrow">
-                  <span>OUR PRODUCTS</span>
-                </div>
-                <h2>Built under the MADS roof</h2>
-              </div>
+            <div className="section-header">
+              <h2>
+                Two distinct apps, <em>one</em> studio
+              </h2>
               <p>
-                Two focused products — one designed for clarity in business
-                operations, the other for quick play and conversation.
+                Explore the products running under MADS — replace the demo
+                previews anytime with your live app screenshots.
               </p>
             </div>
 
             <div className="apps-stack">
               {apps.map((app) => {
-                const isDark = app.variant === "dark";
+                const isAlt = app.accent === "cyan";
+
                 const copyBlock = (
                   <div className="app-copy">
-                    <span
-                      className={`app-tag ${isDark ? "play" : "biz"}`}
-                    >
+                    <span className={`app-badge ${isAlt ? "cyan" : ""}`}>
                       {app.num} · {app.tag}
                     </span>
                     <h3>{app.name}</h3>
                     <p>{app.description}</p>
 
-                    <div className="feature-grid">
+                    <div className="gradient-mini-grid">
                       {app.features.map((feat) => (
-                        <div key={feat.title} className="feature-item">
+                        <div key={feat.title} className="gradient-mini-box">
                           <strong>{feat.title}</strong>
                           <span>{feat.detail}</span>
                         </div>
                       ))}
                     </div>
 
-                    <div className="app-meta-row">
-                      <span className="status-chip">{app.status}</span>
-                    </div>
+                    <span className="app-status">{app.status}</span>
                   </div>
                 );
 
@@ -180,9 +208,11 @@ export default function HomePage() {
                   <article
                     key={app.id}
                     id={app.id}
-                    className={`app-panel ${isDark ? "dark" : ""}`}
+                    className={`glass-box app-panel ${
+                      isAlt ? "alt tint-cyan" : ""
+                    }`}
                   >
-                    {isDark ? (
+                    {isAlt ? (
                       <>
                         {previewBlock}
                         {copyBlock}
@@ -200,54 +230,43 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section id="about" className="about-section">
-          <div className="container about-grid">
-            <div>
-              <div className="eyebrow">
-                <span>ABOUT MADS</span>
-              </div>
-              <h2>Crafted for utility. Built for play.</h2>
+        <section id="about" className="section-block">
+          <div className="container">
+            <div className="section-header">
+              <h2>
+                Why <em>MADS</em> builds differently
+              </h2>
               <p>
-                MADS brings focused engineering to both sides of digital life —
-                helping shops and teams manage billing cleanly while giving
-                players a fast, social corner to unwind.
+                Simple, clean, gradient-framed software designed to feel good on
+                day one and day thousand.
               </p>
             </div>
 
-            <div className="pillars">
-              <div className="pillar">
-                <span>01</span>
-                <h3>Focused Apps</h3>
-                <p>No bloat — each product does its core job cleanly.</p>
-              </div>
-              <div className="pillar">
-                <span>02</span>
-                <h3>Fast Experience</h3>
-                <p>Snappy interfaces designed for daily, repeat use.</p>
-              </div>
-              <div className="pillar">
-                <span>03</span>
-                <h3>Made in India</h3>
-                <p>Built from India for global shops, teams, and players.</p>
-              </div>
+            <div className="gradient-boxes-grid">
+              {pillars.map((item) => (
+                <div
+                  key={item.num}
+                  className={`glass-box grad-feature-box ${item.tint}`}
+                >
+                  <span className="grad-icon">{item.num}</span>
+                  <h3>{item.title}</h3>
+                  <p>{item.detail}</p>
+                </div>
+              ))}
             </div>
           </div>
         </section>
 
-        <section id="contact" className="contact-section">
+        <section id="contact" className="section-block">
           <div className="container">
-            <div className="contact-box">
+            <div className="glass-box cta-box">
               <div>
-                <h2>Want early access or a product demo?</h2>
+                <h2>Want early access or a live demo?</h2>
                 <p>
-                  Reach out to the MADS team for BANIJYIQ or VIPER BYTE
-                  inquiries.
+                  Get in touch with the MADS team for BANIJYIQ or VIPER BYTE.
                 </p>
               </div>
-              <a
-                href="mailto:hello@madsindia.store"
-                className="btn btn-light"
-              >
+              <a href="mailto:hello@madsindia.store" className="btn btn-juicy">
                 hello@madsindia.store
               </a>
             </div>
