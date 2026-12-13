@@ -1,5 +1,7 @@
+import { BanijyiqSlider } from "@/components/BanijyiqSlider";
+
 const VIPER_BYTE_PLAY_STORE_URL =
-  "https://play.google.com/store/search?q=Viper%20Byte%20MADS&c=apps";
+  "https://play.google.com/store/apps/details?id=com.viperbyte.app&pcampaignid=web_share";
 
 const viperScreens = [
   {
@@ -153,7 +155,7 @@ export default function HomePage() {
                 <GooglePlayIcon />
                 <span>Get VIPER BYTE on Google Play</span>
               </a>
-              <a href="#banijyiq" className="btn btn-glass">
+              <a href="#banijyiq" className="btn btn-juicy">
                 Explore BANIJYIQ
               </a>
             </div>
@@ -257,58 +259,41 @@ export default function HomePage() {
                   </div>
 
                   <p>
-                    Billing software and stock inventory management crafted for
-                    shops and growing businesses. Generate GST-ready invoices,
-                    sync SKU quantities in real time, and prevent stockouts.
+                    POS billing, stock &amp; menu control, staff attendance, and
+                    live reports built for cafes and retail teams — works
+                    offline first and syncs encrypted to the cloud.
                   </p>
 
                   <div className="gradient-mini-grid">
                     <div className="gradient-mini-box">
-                      <strong>Instant GST Billing</strong>
-                      <span>Clean invoices in seconds</span>
+                      <strong>Bill In Seconds</strong>
+                      <span>Cash, UPI, card &amp; receipt print</span>
                     </div>
                     <div className="gradient-mini-box">
-                      <strong>Live Stock Ledger</strong>
-                      <span>Real-time SKU &amp; batch sync</span>
+                      <strong>Menu &amp; Stock Control</strong>
+                      <span>Sizes, add-ons &amp; sold-out toggle</span>
                     </div>
                     <div className="gradient-mini-box">
-                      <strong>Low-Stock Alerts</strong>
-                      <span>Reorder warnings before runout</span>
+                      <strong>Team &amp; PIN Attendance</strong>
+                      <span>Role access, shifts &amp; clock-in</span>
                     </div>
                     <div className="gradient-mini-box">
-                      <strong>Revenue Analytics</strong>
-                      <span>Daily &amp; monthly sales pulse</span>
+                      <strong>Offline-First Sync</strong>
+                      <span>Saved locally, encrypted upload</span>
                     </div>
                   </div>
 
                   <div className="app-actions-row">
-                    <a href="#contact" className="btn btn-glass">
+                    <a href="#contact" className="btn btn-juicy">
                       Request BANIJYIQ Demo
                     </a>
                     <span className="app-status">
-                      Business Suite · Preview UI
+                      Business Suite · 9 App Screens
                     </span>
                   </div>
                 </div>
 
-                <div className="preview-frame">
-                  <div className="frame-bar">
-                    <div className="frame-dots">
-                      <i />
-                      <i />
-                      <i />
-                    </div>
-                    <span>banijyiq · billing &amp; stock dashboard</span>
-                  </div>
-                  <div className="frame-img-wrap">
-                    <img
-                      src="/images/banijyiq-demo.jpg"
-                      alt="BANIJYIQ billing software and stock inventory preview"
-                      width={1200}
-                      height={750}
-                    />
-                  </div>
-                </div>
+                <BanijyiqSlider />
               </article>
 
               {/* 02 VIPER BYTE */}

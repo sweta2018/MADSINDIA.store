@@ -172,9 +172,11 @@ img {
   border-radius: 999px;
   font-size: 13px;
   font-weight: 600;
-  color: #081209;
-  background: linear-gradient(131deg, #a8d15f, #76b545 50%, #5dc988);
-  box-shadow: 0 4px 18px rgba(118, 181, 69, 0.35);
+  color: #ffffff;
+  background: linear-gradient(135deg, #4eb857 0%, #2ea66b 100%);
+  border: 1px solid rgba(187, 247, 208, 0.45);
+  box-shadow: 0 6px 20px rgba(34, 197, 94, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
   transition: transform 0.2s ease, filter 0.2s ease;
   white-space: nowrap;
 }
@@ -287,9 +289,11 @@ img {
 }
 
 .btn-juicy {
-  color: #071208;
-  background: linear-gradient(131deg, #a8d15f, #76b545 50%, #5dc988);
-  box-shadow: 0 10px 28px rgba(118, 181, 69, 0.3);
+  color: #ffffff;
+  background: linear-gradient(135deg, #4eb857 0%, #2ea66b 100%);
+  border: 1px solid rgba(187, 247, 208, 0.45);
+  box-shadow: 0 10px 28px rgba(34, 197, 94, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
 }
 
 .btn-juicy:hover {
@@ -577,17 +581,108 @@ img {
   position: relative;
   aspect-ratio: 16 / 10;
   overflow: hidden;
+  background: #0a0c0b;
 }
 
 .frame-img-wrap img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   transition: transform 0.35s ease;
 }
 
 .preview-frame:hover .frame-img-wrap img {
   transform: scale(1.02);
+}
+
+/* Interactive BANIJYIQ Slider */
+.slider-viewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #0b2416;
+}
+
+.slider-track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.slider-slide {
+  flex: 0 0 100%;
+  height: 100%;
+}
+
+.slider-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(11, 13, 11, 0.72);
+  backdrop-filter: blur(8px);
+  color: #ffffff;
+  font-size: 20px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.slider-arrow:hover {
+  background: rgba(46, 166, 107, 0.85);
+  border-color: rgba(187, 247, 208, 0.65);
+  transform: translateY(-50%) scale(1.06);
+}
+
+.slider-arrow.prev {
+  left: 10px;
+}
+
+.slider-arrow.next {
+  right: 10px;
+}
+
+.slider-footer {
+  padding: 10px 14px;
+  background: #141815;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  justify-content: center;
+}
+
+.slider-dots {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.slider-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(255, 255, 255, 0.22);
+  cursor: pointer;
+  padding: 0;
+  transition: width 0.25s ease, background 0.25s ease;
+}
+
+.slider-dot.active {
+  width: 24px;
+  background: linear-gradient(135deg, #4eb857 0%, #2ea66b 100%);
 }
 
 /* VIPER BYTE Screen Gallery (screen2 - screen9) */
@@ -615,7 +710,7 @@ img {
 .screen-media img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   transition: transform 0.35s ease;
 }
 
@@ -780,7 +875,7 @@ img {
   flex-direction: column;
   gap: 10px;
   align-items: flex-start;
-  margin-bottom: 18px;
+  margin-bottom: 28px;
   position: relative;
   z-index: 3;
 }
