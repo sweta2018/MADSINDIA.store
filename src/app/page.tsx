@@ -4,6 +4,9 @@ import { ViperByteWildDeck } from "@/components/ViperByteWildDeck";
 const VIPER_BYTE_PLAY_STORE_URL =
   "https://play.google.com/store/apps/details?id=com.viperbyte.app&pcampaignid=web_share";
 
+const MADS_PLAY_STORE_DEV_URL =
+  "https://play.google.com/store/apps/dev?id=6354817531056026420";
+
 const pillars = [
   {
     num: "01",
@@ -16,7 +19,7 @@ const pillars = [
     num: "02",
     title: "Built Without Bloat",
     detail:
-      "Clear GST & stock workflows in BANIJYIQ, and instant retro play + secret messaging in VIPER BYTE.",
+      "Clear GST & stock workflows in Banijyiq, and instant retro play + secret messaging in Viper Byte.",
     tint: "tint-cyan",
   },
   {
@@ -64,12 +67,12 @@ export default function HomePage() {
           </nav>
 
           <a
-            href={VIPER_BYTE_PLAY_STORE_URL}
+            href={MADS_PLAY_STORE_DEV_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="nav-cta"
           >
-            Get Viper Byte
+            Explore Apps
           </a>
         </div>
       </header>
@@ -91,8 +94,8 @@ export default function HomePage() {
 
             <p className="hero-desc">
               M.A.D.S. India is the mother brand powering smart commerce through{" "}
-              <strong>BANIJYIQ</strong> and retro snake + encrypted secret
-              chat through <strong>VIPER BYTE</strong>.
+              <strong>Banijyiq</strong> and retro snake + encrypted secret
+              chat through <strong>Viper Byte</strong>.
             </p>
 
             <div className="hero-actions">
@@ -103,10 +106,10 @@ export default function HomePage() {
                 className="btn btn-juicy"
               >
                 <GooglePlayIcon />
-                <span>Get VIPER BYTE on Google Play</span>
+                <span>Get Viper Byte on Google Play</span>
               </a>
               <a href="#banijyiq" className="btn btn-juicy">
-                Explore BANIJYIQ
+                Explore Banijyiq
               </a>
             </div>
 
@@ -138,14 +141,14 @@ export default function HomePage() {
                   <div className="app-squircle">
                     <img
                       src="/images/banijiq-logo.jpeg"
-                      alt="BANIJYIQ Logo"
+                      alt="Banijyiq Logo"
                       width={44}
                       height={44}
                     />
                   </div>
                 </div>
                 <div>
-                  <h2>BANIJYIQ</h2>
+                  <h2>Banijyiq</h2>
                   <p>
                     Billing software and live stock inventory management built
                     for speed.
@@ -159,14 +162,14 @@ export default function HomePage() {
                   <div className="app-squircle">
                     <img
                       src="/images/viper-byte-icon.jpeg"
-                      alt="VIPER BYTE Icon"
+                      alt="Viper Byte Icon"
                       width={44}
                       height={44}
                     />
                   </div>
                 </div>
                 <div>
-                  <h2>VIPER BYTE</h2>
+                  <h2>Viper Byte</h2>
                   <p>
                     Play retro Snake across 8 modes, unlock secret Signal chat
                     with a D-pad combo.
@@ -190,21 +193,21 @@ export default function HomePage() {
             </div>
 
             <div className="apps-stack">
-              {/* 01 BANIJYIQ */}
+              {/* 01 Banijyiq */}
               <article id="banijyiq" className="glass-box app-panel">
                 <div className="app-copy">
                   <div className="app-identity">
                     <div className="app-squircle">
                       <img
                         src="/images/banijiq-logo.jpeg"
-                        alt="BANIJYIQ Logo"
+                        alt="Banijyiq Logo"
                         width={54}
                         height={54}
                       />
                     </div>
                     <div>
                       <span className="app-badge">01 · Billing &amp; Stock</span>
-                      <h3>BANIJYIQ</h3>
+                      <h3>Banijyiq</h3>
                     </div>
                   </div>
 
@@ -235,7 +238,7 @@ export default function HomePage() {
 
                   <div className="app-actions-row">
                     <a href="#contact" className="btn btn-juicy">
-                      Request BANIJYIQ Demo
+                      Request Banijyiq Demo
                     </a>
                     <span className="app-status">
                       Business Suite · POS &amp; Inventory
@@ -266,7 +269,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* BANIJYIQ Stacked Deck Showcase (getjuicy-style) */}
+        {/* Banijyiq Stacked Deck Showcase (getjuicy-style) */}
         <BanijyiqWildDeck />
 
         <div className="container">
@@ -276,7 +279,7 @@ export default function HomePage() {
         <section className="section-block">
           <div className="container">
             <div className="apps-stack">
-              {/* 02 VIPER BYTE */}
+              {/* 02 Viper Byte */}
               <article id="viper-byte" className="glass-box app-panel alt tint-cyan">
                 <div className="preview-frame">
                   <div className="frame-bar">
@@ -290,7 +293,7 @@ export default function HomePage() {
                   <div className="frame-img-wrap">
                     <img
                       src="/images/screen1.jpeg"
-                      alt="VIPER BYTE Play Snake Chat in Secret Banner"
+                      alt="Viper Byte Play Snake Chat in Secret Banner"
                       width={1200}
                       height={750}
                     />
@@ -302,14 +305,14 @@ export default function HomePage() {
                     <div className="app-squircle">
                       <img
                         src="/images/viper-byte-icon.jpeg"
-                        alt="VIPER BYTE App Icon"
+                        alt="Viper Byte App Icon"
                         width={54}
                         height={54}
                       />
                     </div>
                     <img
                       src="/images/viberbytetxt.png"
-                      alt="VIPER BYTE"
+                      alt="Viper Byte"
                       className="viper-wordmark"
                       width={180}
                       height={52}
@@ -363,10 +366,10 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* VIPER BYTE Stacked Deck Showcase (getjuicy-style) */}
+        {/* Viper Byte Stacked Deck Showcase (getjuicy-style) */}
         <ViperByteWildDeck />
 
-        {/* Juicy-Style VIPER BYTE Play Store Showcase Banner */}
+        {/* Juicy-Style Viper Byte Play Store Showcase Banner */}
         <section className="section-block">
           <div className="container">
             <div className="juicy-banner">
@@ -374,7 +377,7 @@ export default function HomePage() {
                 <div className="juicy-app-icon">
                   <img
                     src="/images/viper-byte-icon.jpeg"
-                    alt="VIPER BYTE Icon"
+                    alt="Viper Byte Icon"
                     width={62}
                     height={62}
                   />
@@ -393,7 +396,7 @@ export default function HomePage() {
                   className="play-cta-btn"
                 >
                   <GooglePlayIcon />
-                  <span>Get VIPER BYTE on Google Play</span>
+                  <span>Get Viper Byte on Google Play</span>
                 </a>
 
                 <div className="juicy-badges">
@@ -476,10 +479,10 @@ export default function HomePage() {
           <div className="container">
             <div className="glass-box cta-box">
               <div>
-                <h2>Want early access or a BANIJYIQ walkthrough?</h2>
+                <h2>Want early access or a Banijyiq walkthrough?</h2>
                 <p>
-                  Get in touch with the M.A.D.S. India team for BANIJYIQ or
-                  VIPER BYTE inquiries.
+                  Get in touch with the M.A.D.S. India team for Banijyiq or
+                  Viper Byte inquiries.
                 </p>
               </div>
               <a
@@ -504,10 +507,10 @@ export default function HomePage() {
             />
           </a>
           <div className="footer-links">
-            <a href="#banijyiq">BANIJYIQ</a>
-            <a href="#viper-byte">VIPER BYTE</a>
+            <a href="#banijyiq">Banijyiq</a>
+            <a href="#viper-byte">Viper Byte</a>
             <a
-              href={VIPER_BYTE_PLAY_STORE_URL}
+              href={MADS_PLAY_STORE_DEV_URL}
               target="_blank"
               rel="noopener noreferrer"
             >

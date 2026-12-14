@@ -117,41 +117,7 @@ export function ViperByteWildDeck() {
     >
       <div className="wild-glow cyan" aria-hidden="true" />
       <div className="container">
-        <div className="wild-grid">
-          <div className="wild-copy">
-            <div className="wild-pill">
-              <img
-                src="/images/viper-byte-icon.jpeg"
-                alt=""
-                width={18}
-                height={18}
-              />
-              <span>8 Arcade Modes · Signal E2EE · Panic Shake</span>
-            </div>
-
-            <h2>
-              Inside <em>VIPER BYTE.</em>
-            </h2>
-
-            <p className="wild-subtitle">
-              Every mode, seasonal pack, secret D-pad key, and encrypted chat
-              screen designed for speed and privacy.
-            </p>
-
-            <div className="wild-stat">
-              <div className="wild-stat-num">
-                <span className="wild-stat-dot" aria-hidden="true" />
-                <span>
-                  0{active + 1} / 0{viperScreens.length}
-                </span>
-              </div>
-              <div className="wild-stat-title">
-                {current.tag} — {current.title}
-              </div>
-              <div className="wild-stat-desc">{current.desc}</div>
-            </div>
-          </div>
-
+        <div className="wild-grid alt">
           <div className="wild-deck-col">
             <div className="wild-deck vertical">
               {viperScreens.map((screen, i) => {
@@ -183,12 +149,12 @@ export function ViperByteWildDeck() {
               })}
             </div>
 
-            <div className="wild-controls" aria-label="VIPER BYTE screen slider controls">
+            <div className="wild-controls" aria-label="Viper Byte screen slider controls">
               <button
                 type="button"
                 className="wild-nav-btn"
                 onClick={prev}
-                aria-label="Previous VIPER BYTE screen"
+                aria-label="Previous Viper Byte screen"
               >
                 ‹
               </button>
@@ -211,10 +177,44 @@ export function ViperByteWildDeck() {
                 type="button"
                 className="wild-nav-btn"
                 onClick={next}
-                aria-label="Next VIPER BYTE screen"
+                aria-label="Next Viper Byte screen"
               >
                 ›
               </button>
+            </div>
+          </div>
+
+          <div className="wild-copy">
+            <div className="wild-pill">
+              <img
+                src="/images/viper-byte-icon.jpeg"
+                alt=""
+                width={18}
+                height={18}
+              />
+              <span>8 Arcade Modes · Signal E2EE · Panic Shake</span>
+            </div>
+
+            <h2>
+              Inside <em>Viper Byte.</em>
+            </h2>
+
+            <p className="wild-subtitle">
+              Every mode, seasonal pack, secret D-pad key, and encrypted chat
+              screen designed for speed and privacy.
+            </p>
+
+            <div className="wild-stat">
+              <div className="wild-stat-num">
+                <span className="wild-stat-dot" aria-hidden="true" />
+                <span>
+                  0{active + 1} / 0{viperScreens.length}
+                </span>
+              </div>
+              <div className="wild-stat-title">
+                {current.tag} — {current.title}
+              </div>
+              <div className="wild-stat-desc">{current.desc}</div>
             </div>
           </div>
         </div>

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "M.A.D.S. India — BANIJYIQ & VIPER BYTE",
+  title: "M.A.D.S. India — Banijyiq & Viper Byte",
   description:
-    "M.A.D.S. India is the parent studio behind BANIJYIQ (billing & stock inventory software) and VIPER BYTE (retro snake game & secret Signal-encrypted chat).",
+    "M.A.D.S. India is the parent studio behind Banijyiq (billing & stock inventory software) and Viper Byte (retro snake game & secret Signal-encrypted chat).",
 };
 
 export default function RootLayout({

@@ -122,7 +122,7 @@ export function BanijyiqWildDeck() {
             </div>
 
             <h2>
-              See BANIJYIQ <em>in action.</em>
+              See Banijyiq <em>in action.</em>
             </h2>
 
             <p className="wild-subtitle">
@@ -165,7 +165,7 @@ export function BanijyiqWildDeck() {
                     />
                     <div className="wild-card-overlay">
                       <span className="wild-card-chip">
-                        Screen 0{i + 1} · BANIJYIQ
+                        Screen 0{i + 1} · Banijyiq
                       </span>
                       <strong>{screen.title}</strong>
                       <p>{screen.desc}</p>
@@ -175,12 +175,12 @@ export function BanijyiqWildDeck() {
               })}
             </div>
 
-            <div className="wild-controls" aria-label="BANIJYIQ screen slider controls">
+            <div className="wild-controls" aria-label="Banijyiq screen slider controls">
               <button
                 type="button"
                 className="wild-nav-btn"
                 onClick={prev}
-                aria-label="Previous BANIJYIQ screen"
+                aria-label="Previous Banijyiq screen"
               >
                 ‹
               </button>
@@ -203,7 +203,7 @@ export function BanijyiqWildDeck() {
                 type="button"
                 className="wild-nav-btn"
                 onClick={next}
-                aria-label="Next BANIJYIQ screen"
+                aria-label="Next Banijyiq screen"
               >
                 ›
               </button>
