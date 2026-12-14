@@ -1,4 +1,7 @@
 :root {
+  --font-sans: "DM Sans";
+  --font-serif: "Petrona";
+  --font-mono: "JetBrains Mono";
   --bg: #0b0d0b;
   --surface: #131614;
   --surface-2: #181c18;
@@ -381,7 +384,21 @@ img {
 
 /* Sections */
 .section-block {
-  padding: 56px 0;
+  padding: 34px 0;
+}
+
+.app-divider {
+  height: 1px;
+  width: 100%;
+  margin: 14px 0 10px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(168, 209, 95, 0.32) 25%,
+    rgba(93, 201, 136, 0.45) 50%,
+    rgba(168, 209, 95, 0.32) 75%,
+    transparent
+  );
 }
 
 .section-header {
@@ -687,7 +704,7 @@ img {
 /* Juicy-Style Stacked Deck Section for BANIJYIQ */
 .wild-section {
   position: relative;
-  padding: 68px 0;
+  padding: 28px 0;
   overflow: hidden;
 }
 
@@ -701,6 +718,15 @@ img {
     transparent 78%
   );
   pointer-events: none;
+}
+
+.wild-glow.cyan {
+  background: radial-gradient(
+    55% 65% at 55% 50%,
+    rgba(93, 201, 136, 0.16),
+    rgba(34, 211, 238, 0.12) 45%,
+    transparent 78%
+  );
 }
 
 .wild-grid {
@@ -799,7 +825,7 @@ img {
 .wild-deck {
   display: grid;
   width: 100%;
-  padding: 24px 22% 20px 0;
+  padding: 8px 22% 16px 0;
   justify-items: start;
 }
 
@@ -821,6 +847,17 @@ img {
   cursor: pointer;
   padding: 0;
   text-align: left;
+}
+
+.wild-deck.vertical {
+  padding: 8px 34% 16px 4%;
+  justify-items: center;
+}
+
+.wild-card.vertical {
+  max-width: 280px;
+  aspect-ratio: 9 / 16;
+  border-radius: 26px;
 }
 
 .wild-card.is-front {
@@ -933,7 +970,16 @@ img {
 }
 
 @media (max-width: 980px) {
-  .wild-grid {
+  .wild-glow.cyan {
+  background: radial-gradient(
+    55% 65% at 55% 50%,
+    rgba(93, 201, 136, 0.16),
+    rgba(34, 211, 238, 0.12) 45%,
+    transparent 78%
+  );
+}
+
+.wild-grid {
     grid-template-columns: 1fr;
     text-align: center;
   }
@@ -945,6 +991,10 @@ img {
   .wild-deck {
     padding: 20px 14% 16px 0;
     justify-items: center;
+  }
+
+  .wild-deck.vertical {
+    padding: 20px 26% 16px 0;
   }
 }
 

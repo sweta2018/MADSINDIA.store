@@ -1,58 +1,8 @@
 import { BanijyiqWildDeck } from "@/components/BanijyiqWildDeck";
+import { ViperByteWildDeck } from "@/components/ViperByteWildDeck";
 
 const VIPER_BYTE_PLAY_STORE_URL =
   "https://play.google.com/store/apps/details?id=com.viperbyte.app&pcampaignid=web_share";
-
-const viperScreens = [
-  {
-    src: "/images/screen2.jpeg",
-    tag: "Retro Console",
-    title: "Snake, Remixed",
-    desc: "Classic handheld D-pad controls on modern screens.",
-  },
-  {
-    src: "/images/screen3.jpeg",
-    tag: "High Scores",
-    title: "Eat. Grow. Win!",
-    desc: "Unlock medals and chase your longest run.",
-  },
-  {
-    src: "/images/screen4.jpeg",
-    tag: "8 Modes",
-    title: "8 Ways to Play",
-    desc: "Classic, Stage, Time, Maze, Portal, Poison, Darkness & Bomb Miner.",
-  },
-  {
-    src: "/images/screen5.jpeg",
-    tag: "Themes",
-    title: "Seasonal Packs",
-    desc: "Festive visual skins for special occasions.",
-  },
-  {
-    src: "/images/screen6.jpeg",
-    tag: "Stealth Unlock",
-    title: "Your Secret Key",
-    desc: "A custom 4-arrow D-pad combo opens your private chat.",
-  },
-  {
-    src: "/images/screen7.jpeg",
-    tag: "Instants",
-    title: "Snap & Share",
-    desc: "Quick photo instants and reactions for buddies.",
-  },
-  {
-    src: "/images/screen8.jpeg",
-    tag: "Encrypted",
-    title: "Chat in Secret",
-    desc: "End-to-end encrypted messaging with the Signal Protocol.",
-  },
-  {
-    src: "/images/screen9.jpeg",
-    tag: "Vault Lock",
-    title: "Locked Tight",
-    desc: "Fingerprint, PIN, idle lock, and Panic Shake protection.",
-  },
-];
 
 const pillars = [
   {
@@ -174,7 +124,7 @@ export default function HomePage() {
                   </div>
                 </div>
                 <div>
-                  <h2>M.A.D.S. Studio</h2>
+                  <h2>M.A.D.S. India</h2>
                   <p>
                     Independent software house building sharp business tools and
                     playful privacy-first social apps.
@@ -312,7 +262,20 @@ export default function HomePage() {
                   </div>
                 </div>
               </article>
+            </div>
+          </div>
+        </section>
 
+        {/* BANIJYIQ Stacked Deck Showcase (getjuicy-style) */}
+        <BanijyiqWildDeck />
+
+        <div className="container">
+          <div className="app-divider" aria-hidden="true" />
+        </div>
+
+        <section className="section-block">
+          <div className="container">
+            <div className="apps-stack">
               {/* 02 VIPER BYTE */}
               <article id="viper-byte" className="glass-box app-panel alt tint-cyan">
                 <div className="preview-frame">
@@ -400,52 +363,8 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* BANIJYIQ Stacked Deck Showcase (getjuicy-style) */}
-        <BanijyiqWildDeck />
-
-        {/* VIPER BYTE Screens Showcase */}
-        <section id="screens" className="section-block">
-          <div className="container">
-            <div className="section-header">
-              <h2>
-                Inside <em>VIPER BYTE</em>
-              </h2>
-              <p>
-                Every mode, seasonal pack, secret D-pad key, and encrypted chat
-                screen designed for speed and privacy.
-              </p>
-            </div>
-
-            <div className="screens-grid">
-              {viperScreens.map((screen, idx) => (
-                <div
-                  key={screen.src}
-                  className={`glass-box screen-card ${
-                    idx % 3 === 1
-                      ? "tint-cyan"
-                      : idx % 3 === 2
-                        ? "tint-warm"
-                        : ""
-                  }`}
-                >
-                  <div className="screen-media">
-                    <img
-                      src={screen.src}
-                      alt={`${screen.title} — ${screen.desc}`}
-                      width={450}
-                      height={800}
-                    />
-                  </div>
-                  <div className="screen-meta">
-                    <span>{screen.tag}</span>
-                    <h3>{screen.title}</h3>
-                    <p>{screen.desc}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
+        {/* VIPER BYTE Stacked Deck Showcase (getjuicy-style) */}
+        <ViperByteWildDeck />
 
         {/* Juicy-Style VIPER BYTE Play Store Showcase Banner */}
         <section className="section-block">
