@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 
 const screens = [
   {
@@ -84,15 +84,6 @@ function getCardStyle(offset: number): React.CSSProperties {
 
 export function BanijyiqWildDeck() {
   const [active, setActive] = useState(0);
-  const [paused, setPaused] = useState(false);
-
-  useEffect(() => {
-    if (paused) return;
-    const timer = setInterval(() => {
-      setActive((prev) => (prev + 1) % screens.length);
-    }, 4200);
-    return () => clearInterval(timer);
-  }, [paused]);
 
   const prev = () =>
     setActive((i) => (i - 1 + screens.length) % screens.length);
@@ -101,12 +92,7 @@ export function BanijyiqWildDeck() {
   const current = screens[active];
 
   return (
-    <section
-      id="banijyiq-screens"
-      className="wild-section"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-    >
+    <section id="banijyiq-screens" className="wild-section">
       <div className="wild-glow" aria-hidden="true" />
       <div className="container">
         <div className="wild-grid">

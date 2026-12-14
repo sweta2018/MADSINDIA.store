@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 
 const viperScreens = [
   {
@@ -92,15 +92,6 @@ function getVerticalCardStyle(offset: number): React.CSSProperties {
 
 export function ViperByteWildDeck() {
   const [active, setActive] = useState(0);
-  const [paused, setPaused] = useState(false);
-
-  useEffect(() => {
-    if (paused) return;
-    const timer = setInterval(() => {
-      setActive((prev) => (prev + 1) % viperScreens.length);
-    }, 4200);
-    return () => clearInterval(timer);
-  }, [paused]);
 
   const prev = () =>
     setActive((i) => (i - 1 + viperScreens.length) % viperScreens.length);
@@ -109,12 +100,7 @@ export function ViperByteWildDeck() {
   const current = viperScreens[active];
 
   return (
-    <section
-      id="screens"
-      className="wild-section"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-    >
+    <section id="screens" className="wild-section">
       <div className="wild-glow cyan" aria-hidden="true" />
       <div className="container">
         <div className="wild-grid alt">
