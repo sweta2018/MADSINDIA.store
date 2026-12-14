@@ -1,4 +1,4 @@
-import { BanijyiqSlider } from "@/components/BanijyiqSlider";
+import { BanijyiqWildDeck } from "@/components/BanijyiqWildDeck";
 
 const VIPER_BYTE_PLAY_STORE_URL =
   "https://play.google.com/store/apps/details?id=com.viperbyte.app&pcampaignid=web_share";
@@ -288,12 +288,29 @@ export default function HomePage() {
                       Request BANIJYIQ Demo
                     </a>
                     <span className="app-status">
-                      Business Suite · 9 App Screens
+                      Business Suite · POS &amp; Inventory
                     </span>
                   </div>
                 </div>
 
-                <BanijyiqSlider />
+                <div className="preview-frame">
+                  <div className="frame-bar">
+                    <div className="frame-dots">
+                      <i />
+                      <i />
+                      <i />
+                    </div>
+                    <span>banijyiq · billing, staff &amp; reports</span>
+                  </div>
+                  <div className="frame-img-wrap">
+                    <img
+                      src="/images/banijyiq-main.jpeg"
+                      alt="Banijyiq — Billing, Staff and Reports for Restaurants"
+                      width={1280}
+                      height={640}
+                    />
+                  </div>
+                </div>
               </article>
 
               {/* 02 VIPER BYTE */}
@@ -382,6 +399,9 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+
+        {/* BANIJYIQ Stacked Deck Showcase (getjuicy-style) */}
+        <BanijyiqWildDeck />
 
         {/* VIPER BYTE Screens Showcase */}
         <section id="screens" className="section-block">
@@ -543,8 +563,11 @@ export default function HomePage() {
                   VIPER BYTE inquiries.
                 </p>
               </div>
-              <a href="mailto:hello@madsindia.store" className="btn btn-juicy">
-                hello@madsindia.store
+              <a
+                href="mailto:madsindia.official@gmail.com"
+                className="btn btn-juicy"
+              >
+                madsindia.official@gmail.com
               </a>
             </div>
           </div>
