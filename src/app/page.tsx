@@ -52,10 +52,10 @@ export default function HomePage() {
         <div className="header-bar">
           <a href="#top" className="mads-logo-pill" aria-label="MADS India Home">
             <img
-              src="/images/mads-logo.png"
+              src="/images/mads-logo.svg"
               alt="M.A.D.S. India Logo"
-              width={130}
-              height={36}
+              width={156}
+              height={28}
             />
           </a>
 
@@ -119,10 +119,10 @@ export default function HomePage() {
                   <span className="bento-kicker">MOTHER BRAND</span>
                   <div className="mads-logo-pill">
                     <img
-                      src="/images/mads-logo.png"
+                      src="/images/mads-logo.svg"
                       alt="M.A.D.S. India"
-                      width={92}
-                      height={26}
+                      width={134}
+                      height={24}
                     />
                   </div>
                 </div>
@@ -500,10 +500,10 @@ export default function HomePage() {
         <div className="container footer-inner">
           <a href="#top" className="mads-logo-pill" aria-label="MADS India">
             <img
-              src="/images/mads-logo.png"
+              src="/images/mads-logo.svg"
               alt="M.A.D.S. India"
-              width={110}
-              height={30}
+              width={145}
+              height={26}
             />
           </a>
           <div className="footer-links">

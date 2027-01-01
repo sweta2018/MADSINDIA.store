@@ -23,7 +23,7 @@ export default function RootLayout({
         />
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Petrona:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&display=swap"
         />
       </head>
       <body suppressHydrationWarning>{children}</body>
